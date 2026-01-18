@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscriptions Ateliers Informatiques</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Ateliers Numériques</h1>
+    <nav role="navigation">
+      <ul>
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#">Programme</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+   
+  </header>
+
+  <main>
+    <section class="workshops">
+      <h2>Nos Ateliers</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Titre</th>
+            <th>Durée</th>
+            <th>Niveau</th>
+            <th>Prix</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Advanced Algorithmics</td>
+            <td>2h</td>
+            <td>Débutant</td>
+            <td>150 DH </td>
+            <td>12 nov 2025</td>
+          </tr>
+          <tr>
+            <td>Linux</td>
+            <td>2h</td>
+            <td>Débutant</td>
+            <td>150 DH</td>
+            <td>14 nov 2025</td>
+          </tr>
+          <tr>
+            <td>Programmation en Python</td>
+            <td>3h</td>
+            <td>Intermédiaire</td>
+            <td>100 DH</td>
+            <td>16 nov 2025</td>
+          </tr>
+          <tr>
+            <td>secure web programming</td>
+            <td>4h</td>
+            <td>Avancé</td>
+            <td>100 DH</td>
+            <td>20 nov 2025</td>
+          </tr>
+          <tr>
+            <td>Programmation en C++</td>
+            <td>2h</td>
+            <td>Débutant</td>
+            <td>150</td>
+            <td>22 nov 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="signup-form">
+      <h2>Inscription à un atelier</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Informations personnelles</legend>
+
+          <label for="prenom">Prénom :</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+
+          <label for="nom">Nom :</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+          <label for="email">Email :</label>
+          <input type="email" id="email" name="email" placeholder="exemple@mail.com" required title="Entrez une adresse email valide">
+
+          <label for="date">Date de naissance :</label>
+          <input type="date" id="date" name="date" required>
+
+          <div class="genre">
+            <span>Genre :</span>
+            <label><input type="radio" name="genre" value="femme" required> Femme</label>
+            <label><input type="radio" name="genre" value="homme"> Homme</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Choix d'atelier</legend>
+
+          <div class="checkbox-group">
+            <label class="checkbox-btn">
+              <input type="checkbox" name="atelier" value="html">
+              <span>HTML</span>
+            </label>
+            <label class="checkbox-btn">
+              <input type="checkbox" name="atelier" value="css">
+              <span>CSS</span>
+            </label>
+            <label class="checkbox-btn">
+              <input type="checkbox" name="atelier" value="python">
+              <span>Python</span>
+            </label>
+          </div>
+
+          <label for="niveau">Niveau d'expérience :</label>
+          <select id="niveau" name="niveau">
+            <option value="debutant">Débutant</option>
+            <option value="intermediaire">Intermédiaire</option>
+            <option value="avance">Avancé</option>
+          </select>
+
+          <label for="justif">Justificatif (optionnel) :</label>
+          <input type="file" id="justif" name="justif" accept=".pdf,.jpg,.png">
+
+          <label for="commentaire">Commentaire :</label>
+          <textarea id="commentaire" name="commentaire" rows="4" placeholder="Vos remarques..."></textarea>
+        </fieldset>
+
+        <div class="buttons">
+          <button type="submit">Envoyer</button>
+          <button type="reset">Réinitialiser</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact : ateliers@exemple.com | Téléphone : +212 6 00 00 00 00</p>
+    <p>&copy; 2025 Ateliers Numériques</p>
+  </footer>
+</body>
+</html>

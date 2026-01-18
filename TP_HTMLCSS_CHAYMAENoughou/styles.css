@@ -1,0 +1,214 @@
+:root {
+  --primary: #a37b6c;
+  --accent: #ff7a59;
+  --bg: #f6f8fb;
+  --text: #1b1b1f;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  padding: 1rem 2rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+  color: var(--accent);
+  transition: color 0.3s ease;
+}
+
+main {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.workshops {
+  flex: 1 1 60%;
+}
+
+.workshops table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.workshops th, .workshops td {
+  padding: 0.8rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.workshops thead {
+  background: var(--primary);
+  color: white;
+}
+
+.workshops tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.workshops tr:hover {
+  background-color: #e9f4ff;
+  transition: background 0.3s ease;
+}
+
+.signup-form {
+  flex: 1 1 35%;
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.signup-form fieldset {
+  border: 1px solid #ccc;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: var(--radius);
+}
+
+.signup-form legend {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.signup-form label {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.signup-form input,
+.signup-form select,
+.signup-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  font: inherit;
+}
+
+.signup-form input:focus,
+.signup-form select:focus,
+.signup-form textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 4px var(--accent);
+}
+
+.genre label {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+
+.checkbox-btn {
+  position: relative;
+  display: inline-block;
+}
+
+.checkbox-btn input {
+  display: none;
+}
+
+.checkbox-btn span {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.checkbox-btn input:checked + span {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+  transform: scale(1.05);
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background: var(--accent);
+  transform: scale(1.05);
+}
+
+footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+}
+
+@media (max-width: 700px) {
+  main {
+    flex-direction: column;
+  }
+
+  .workshops, .signup-form {
+    flex: 1 1 100%;
+  }
+}
+
+
